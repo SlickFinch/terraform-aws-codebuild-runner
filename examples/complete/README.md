@@ -31,7 +31,7 @@ Creates a VPC with NAT, an empty Secrets Manager secret and a runner for `acme/i
 | Name | Source | Version |
 | ---- | ------ | ------- |
 | <a name="module_runner"></a> [runner](#module\_runner) | ../.. | n/a |
-| <a name="module_vpc"></a> [vpc](#module\_vpc) | terraform-aws-modules/vpc/aws | ~> 6.7 |
+| <a name="module_vpc"></a> [vpc](#module\_vpc) | terraform-aws-modules/vpc/aws | 6.9.0 |
 
 ## Resources
 
