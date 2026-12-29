@@ -6,7 +6,7 @@ provider "aws" {
 
 module "vpc" {
   source  = "terraform-aws-modules/vpc/aws"
-  version = "~> 6.7"
+  version = "6.9.0"
 
   name               = "example-runner"
   cidr               = "10.20.0.0/16"
